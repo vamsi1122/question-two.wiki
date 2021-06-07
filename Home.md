@@ -2,4 +2,4 @@
 
 2) I would prefer to use CI/CD including container orchestration platform. Kubernetes is considered an industry standard for container orchestration platforms. To consider if an application is running in 2 replicas, and now there's a small change in the app. If we re-deploy using rolling update service, first it will take down one pod and update, once the app comes to readiness it will route all the traffic to the new pod and update the other pod accordingly. The rolling update ensures we always have some ready backend pods to serve client requests. 
 
-3)
+3) I would choose Azure for the explanation. To deploy foo.com App, I would use Azure DevOps: Azure repo to store the source code, Azure pipelines(CI/CD) to deploy the container image to Azure container registry, ARM Service connection (App Registration, Active Directory is built-in management solution to store service principle which is used to create a secure identity-based authentication connection to deploy resources in a specific subscription, Key Vault is used to store service principle password). AKS(Azure K8’s) will deploy the container image to the ACR using CI/CD.
